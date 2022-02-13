@@ -9,3 +9,7 @@
 # 키보드 조작 기능
 
 * keydown, keyup 이벤트: https://ko.javascript.info/keyboard-events
+
+# 최단, 최장 기록 강조 효과
+
+* 데이터 속성 사용하기: https://developer.mozilla.org/ko/docs/Learn/HTML/Howto/Use_data_attributes
