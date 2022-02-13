@@ -8,4 +8,4 @@
 
 # 키보드 조작 기능
 
-* keydown 이벤트: https://developer.mozilla.org/ko/docs/Web/API/Document/keydown_event
+* keydown, keyup 이벤트: https://ko.javascript.info/keyboard-events
